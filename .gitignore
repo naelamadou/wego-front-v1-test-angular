@@ -1,0 +1,45 @@
+# Fichiers Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Fichiers Angular
+dist/
+out-tsc/
+.angular/
+.angular-cache/
+
+# Fichiers IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Environnements
+.env
+.env.*
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Tests coverage
+coverage/
+karma-coverage/
+
+# Cache
+.cache/
+tmp/
+temp/
+
+# Compilés
+*.tsbuildinfo
+
+# Angular build output
+build/
